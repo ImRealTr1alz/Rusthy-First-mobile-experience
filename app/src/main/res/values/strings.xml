@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Rusthy Voxel</string>
+
+    <!-- Game Modes & HUD -->
+    <string name="mode_creative">Yaratıcı</string>
+    <string name="mode_survival">Hayatta Kalma</string>
+    <string name="hud_fps_format">%1$d FPS</string>
+    <string name="hud_fov_format">FOV %1$d°</string>
+    <string name="hud_flying_badge">UÇUŞ</string>
+    <string name="hud_crouching_badge">EĞİLME</string>
+    <string name="hud_sprint_badge">KOŞU</string>
+    <string name="hud_crafting_table_prompt">3x3 Üretim Masası (Koy/Aç)</string>
+
+    <!-- Action Controls -->
+    <string name="action_break">Kır</string>
+    <string name="action_place">Koy</string>
+    <string name="action_jump">Zıpla</string>
+    <string name="action_crouch">Eğil</string>
+    <string name="action_fly">Uç</string>
+    <string name="action_sprint">Koş</string>
+    <string name="action_inventory">Envanter</string>
+    <string name="action_pause">Ayarlar</string>
+
+    <!-- Pause & Settings Menu -->
+    <string name="menu_title">Oyun &amp; Performans</string>
+    <string name="menu_resume">Oyuna Dön</string>
+    <string name="menu_game_mode">Oyun Modu</string>
+    <string name="menu_texture_pack">16x16 Doku Paketi</string>
+    <string name="menu_render_distance">Görüş Mesafesi (Chunk)</string>
+    <string name="menu_fov">Temel FOV</string>
+    <string name="menu_sensitivity">Dokunmatik Hassasiyet</string>
+    <string name="menu_show_fps">FPS ve Telemetriyi Göster</string>
+    <string name="menu_new_world">Yeni Sonsuz Dünya</string>
+    <string name="menu_respawn">Yeniden Doğ</string>
+    <string name="menu_died_title">Öldün!</string>
+    <string name="menu_died_subtitle">Hayatta kalma modunda canın tükendi.</string>
+
+    <!-- Inventory & Crafting -->
+    <string name="inv_title_backpack">Envanter</string>
+    <string name="inv_title_creative">Yaratıcı Katalog</string>
+    <string name="inv_tab_backpack">Çanta</string>
+    <string name="inv_tab_creative">Bloklar</string>
+    <string name="craft_title_2x2">Hızlı Üretim (2x2)</string>
+    <string name="craft_title_3x3">Üretim Masası (3x3)</string>
+    <string name="craft_recipes_title">Tarifler</string>
+    <string name="craft_clear_grid">Temizle</string>
+    <string name="craft_do_craft">Üret</string>
+    <string name="craft_need_table">3x3 Masa Gerekli</string>
+    <string name="inv_close">Kapat</string>
+    <string name="inv_hint_tap">Yuva seç ve taşı veya tarife dokun</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_pause_button">Duraklat ve Ayarlar</string>
+    <string name="cd_inventory_button">Envanter ve Üretim</string>
+    <string name="cd_sprint_button">Koşu Modu</string>
+    <string name="cd_mode_button">Oyun Modu Değiştir</string>
+    <string name="cd_heart_icon">Can Kalbi</string>
+    <string name="cd_item_icon">Eşya Simgesi</string>
+</resources>

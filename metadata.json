@@ -1,0 +1,6 @@
+{
+  "name": "Rusthy Voxel",
+  "description": "High-FPS landscape voxel sandbox with infinite procedural worlds, 16x16 texture packs, culling, Creative & Survival modes, crouching, flying, inventory, and crafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
